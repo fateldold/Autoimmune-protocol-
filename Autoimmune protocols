@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Healing Protocols</title>
+<style>
+body{font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#f8f9fa;color:#222;line-height:1.6}
+header{background:#2c7a7b;color:#fff;padding:20px;text-align:center}
+header h1{margin:0;font-size:2rem}
+nav{background:#e0f2f1;padding:10px;text-align:center;position:sticky;top:0}
+nav a{margin:0 15px;color:#2c7a7b;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+section{max-width:900px;margin:40px auto;padding:0 20px}
+h2{color:#2c7a7b}
+ul{margin:0 0 1em 1.2em}
+footer{background:#e0f2f1;color:#444;text-align:center;padding:20px;margin-top:40px}
+footer a{color:#2c7a7b;text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Healing Protocols</h1>
+  <p>Three complete natural health protocols combined in one page</p>
+</header>
+
+<nav>
+  <a href="#autoimmune">4-Week Autoimmune Protocol</a>
+  <a href="#juice">Healing Juice Protocol</a>
+  <a href="#herbs">Herbs for Autoimmune Flares</a>
+</nav>
+
+<section id="autoimmune">
+  <h2>4-Week Autoimmune Protocol</h2>
+  <p><strong>Morning:</strong> 16–32 oz distilled water with fresh lemon, then 16–32 oz celery juice, then a Heavy Metal Detox Smoothie (wild blueberries, bananas, orange juice, cilantro, barley grass juice powder, spirulina, Atlantic dulse, water).</p>
+  <p><strong>Snacks:</strong> Apples and dates as needed.</p>
+  <p><strong>Lunch:</strong> Large salad with citrus herb dressing or zucchini noodles with tomato-spinach sauce.</p>
+  <p><strong>Dinner:</strong> Cooked vegetables or vegetable soup with optional salad.</p>
+  <p><strong>Herbal Support:</strong> Dr. Morse’s <em>Fab 4 Kit</em> and <em>Adrenal Formula</em> – 2 full droppers (or 2 capsules) three times a day.</p>
+  <p>Drink lemon-distilled water through the day. You can repeat this cleanse up to three times a year. Gradually reintroduce foods after four weeks while keeping fruit/raw meals until dinner.</p>
+</section>
+
+<section id="juice">
+  <h2>Healing Juice Protocol</h2>
+  <p><strong>Juice Recipe (≈1 Quart):</strong> 1 bunch celery, 1 cucumber, 2 green apples, 1 bunch parsley, 1 bunch cilantro, 1 inch fresh ginger, 1 peeled lemon. Strain well.</p>
+  <p><strong>Daily Amount:</strong> 4–6 quarts (1–1.5 gallons) total: about 3 quarts of Healing Juice plus 3 quarts of astringent fruit juices (orange, grapefruit, pineapple, watermelon or apple).</p>
+  <p>Astringent fruit juices help dissolve mucoid plaque and biofilms. Continue until all waste stops (often 30, 60 or 90 days). Afterward, maintain a mostly raw vegan diet to preserve results.</p>
+</section>
+
+<section id="herbs">
+  <h2>Herbs for Autoimmune Flares & Symptoms</h2>
+  <p>Take <strong>2 full droppers of tincture or 2 capsules, three times a day</strong> of the herbs below (check with a qualified professional first):</p>
+  <ul>
+    <li><strong>Anti-Inflammatory & Immune-Modulating:</strong> Turmeric (curcumin), Boswellia (Frankincense), Ginger, Holy Basil (Tulsi), Green tea (EGCG)</li>
+    <li><strong>Support for Fatigue & Adrenal Balance:</strong> Ashwagandha, Rhodiola, Licorice root (avoid with high blood pressure)</li>
+    <li><strong>Digestive & Gut-Healing:</strong> Slippery Elm, Marshmallow root, Chamomile</li>
+    <li><strong>Immune-Balancing & Infection-Fighting:</strong> Reishi mushroom, Astragalus (avoid during acute fever), Elderberry</li>
+  </ul>
+
+  <h3>Trusted Herbal Sources</h3>
+  <ul>
+    <li><a href="https://drchristophersherbshop.com/" target="_blank">Dr Christopher products</a></li>
+    <li><a href="https://www.kingdomcomehome.shop/herbal-supplements-tinctures?ref=AS" target="_blank">KCH Tinctures</a></li>
+    <li><a href="http://aspireiq.go2cloud.org/aff_c?offer_id=24&aff_id=21816" target="_blank">Mountain Rose Herbs</a></li>
+    <li><a href="https://www.drmorsesherbalhealthclub.com/collections/signature-formulas?fs=e&s=cl" target="_blank">Dr Morse’s Herbal Health Club</a></li>
+  </ul>
+</section>
+
+<footer>
+  © 2025 Healing Protocols. This page is for informational purposes only and not a substitute for professional medical advice.
+</footer>
+
+</body>
+</html>
